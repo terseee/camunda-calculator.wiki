@@ -7,3 +7,7 @@
 Вкладка `Maven`
 
 `Plugins > spring-boot > spring-boot:run`
+
+Открыть в браузере адрес `localhost:8080`
+
+Логин:пароль по умолчанию - `demo:demo`
